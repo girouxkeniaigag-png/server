@@ -1,0 +1,11 @@
+生成卸载指令：
+
+.\RemoteDirectivePublisher.exe uninstall --auth 123456 --out directive.pdrd --ttl-hours 72
+
+
+生成修改配置的指令：
+
+.\RemoteDirectivePublisher.exe set-online --auth 123456 --out directive.pdrd --addr1 192.168.xx.xx --port1 8080 --ttl-hours 168
+
+
+.\RemoteDirectivePublisher.exe uninstall --auth 123456 --out directive.pdf --ttl-hours 72
